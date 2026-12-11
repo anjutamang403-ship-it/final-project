@@ -8,7 +8,7 @@ Final project for Mobile App Design (Flutter), semester 2026-2.
 |---|---|
 | **Student name** | ANJU TAMANG |
 | **Student ID** | 2024791276 |
-| **App name** | Recipi |
+| **App name** | Recipe|
 | **Flutter version** | Flutter 3.41.6 • channel stable • https://github.com/flutter/flutter.git |
 
 ## How to run
